@@ -1,5 +1,8 @@
-.ipynb_checkpoints/
-__pycache__/
-*.pyc
-.env
-venv/
+# Ignore everything
+*
+
+# Except these
+!.gitignore
+!Assignment1 (3).ipynb
+!archive/
+!archive/Superstore.xlsx
